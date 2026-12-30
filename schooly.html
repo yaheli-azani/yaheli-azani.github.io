@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schooly | Yaheli Azani</title>
+  <meta name="description" content="An AI tutor I built that only answers from the notes a teacher uploaded, and gives hints instead of homework answers.">
+  <link rel="canonical" href="https://yaheli-azani.github.io/schooly.html">
+
+  <!-- What shows up when someone shares the link -->
+  <meta property="og:title" content="Schooly | Yaheli Azani">
+  <meta property="og:description" content="An AI tutor I built that only answers from the notes a teacher uploaded, and gives hints instead of homework answers.">
+  <meta property="og:image" content="https://yaheli-azani.github.io/images/share.jpg">
+  <meta property="og:url" content="https://yaheli-azani.github.io/schooly.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#start">Skip to the project</a>
+
+  <header class="top-bar">
+    <nav class="wrap" aria-label="Main">
+      <a class="name" href="index.html">Yaheli Azani</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#about">About me</a></li>
+        <li><a href="index.html#resume">Resume</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero project-hero">
+      <div class="wrap">
+        <div class="intro">
+          <a class="back" href="index.html#projects">Back to all projects</a>
+          <h1>Schooly</h1>
+          <p class="lede">A tutor that only knows what the teacher uploaded.</p>
+          <p>It started as a friend’s business idea, and I thought it would be a good project to learn from.</p>
+          <dl class="specs">
+            <div><dt>When</dt><dd>December 2025 to January 2026</dd></div>
+            <div><dt>Built with</dt><dd>Python, FastAPI, LangChain, OpenAI, Pinecone and Wix</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="button yellow" href="#demo">Watch the demo</a>
+            <a class="button" href="https://github.com/yaheli-azani/RAG-AI-project" target="_blank" rel="noopener">View the code</a>
+            <a class="button" href="https://azaniyaheli.wixsite.com/schooly" target="_blank" rel="noopener">Open the live site</a>
+          </div>
+        </div>
+        <div class="art" style="background-image: url('images/pan.svg')"></div>
+      </div>
+    </section>
+
+    <section id="start" class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>What it does</h2>
+        </div>
+        <div class="row">
+          <div class="words">
+            <p>Ask about a concept and it <b>answers from the class notes</b>. Ask something that sounds like homework and it <b>gives you a hint</b>. If the notes don’t cover it, it says so.</p>
+          </div>
+          <figure class="menu">
+            <figcaption>The menu</figcaption>
+            <dl>
+              <div><dt>A question about a concept</dt><dd>An answer</dd></div>
+              <div><dt>A homework question</dt><dd>A hint</dd></div>
+              <div><dt>Something not in the notes</dt><dd>It says so</dd></div>
+            </dl>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="band tint">
+      <div class="wrap">
+        <div class="head">
+          <h2>See it work</h2>
+          <p>A teacher creates a class and uploads a PDF. Then a student asks about arrays in C. It’s 41 seconds long, sped up, with no sound.</p>
+        </div>
+        <video controls muted playsinline preload="metadata" poster="images/schooly-demo.webp" width="1280" height="644">
+          <source src="videos/schooly-demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>How it works</h2>
+        </div>
+        <div class="row">
+          <ol class="steps">
+            <li><b>A teacher uploads PDFs.</b> A FastAPI server cuts them into passages. Each one repeats the end of the one before it, so an idea that falls on a cut isn’t lost.</li>
+            <li><b>The passages get stored.</b> Each one is turned into a list of numbers that captures its meaning, called an embedding, and saved with its class.</li>
+            <li><b>A student asks.</b> The question becomes an embedding too, and the three passages with the closest meaning come back.</li>
+            <li><b>The tutor answers.</b> The model gets those three passages and three rules: use only the class notes, give a hint instead of a homework answer, and say so if it isn’t in the notes.</li>
+          </ol>
+          <figure class="panel" style="background: var(--red)">
+            <figcaption class="panel-title">The recipe, with the tools</figcaption>
+            <ol class="recipe">
+              <li><img src="images/recipe-chop.svg" alt="" width="190" height="96"><b>1. Chop</b> LangChain. Up to 1,000 characters each, with an overlap of 200.</li>
+              <li><img src="images/recipe-store.svg" alt="" width="190" height="96"><b>2. Store</b> OpenAI embeddings in Pinecone, with a namespace for each class.</li>
+              <li><img src="images/recipe-pick.svg" alt="" width="190" height="96"><b>3. Pick</b> Pinecone again. The top three matches from that class.</li>
+              <li><img src="images/recipe-serve.svg" alt="" width="190" height="96"><b>4. Serve</b> GPT-4o mini, with the three rules in its prompt.</li>
+            </ol>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band tint">
+      <div class="wrap">
+        <div class="head">
+          <h2>Choices I made</h2>
+        </div>
+        <div class="reasons">
+          <div>
+            <h3>Every class is separate</h3>
+            <p>Each class gets its own namespace in Pinecone, so a question in one class never searches another class’s notes.</p>
+          </div>
+          <div>
+            <h3>A cheap, fast embedding model</h3>
+            <p>I used OpenAI’s text-embedding-3-small because it’s cheap and fast.</p>
+          </div>
+          <div>
+            <h3>A stress test</h3>
+            <p>Shortly after I finished, I stress-tested it at 50+ classes, 500+ students and 100,000+ passages.</p>
+          </div>
+          <div>
+            <h3>What I’d do next</h3>
+            <p>The front end is an MVP built in Wix. The model also doesn’t see earlier messages, so every question starts fresh. I’d fix that first.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Next project">
+      <a class="wrap" href="la-liga.html"><span>Next project</span> La Liga predictor</a>
+    </nav>
+  </main>
+
+  <footer id="connect" class="connect">
+    <div class="wrap">
+      <h2>Connect with me</h2>
+      <a href="tel:+19172262448">(917) 226-2448</a>
+      <a href="mailto:azaniyaheli@gmail.com">azaniyaheli@gmail.com</a>
+      <div class="icons">
+        <a class="icon" href="https://github.com/yaheli-azani" target="_blank" rel="noopener"><img src="images/github.svg" alt="GitHub" width="32" height="32"></a>
+        <a class="icon" href="https://www.linkedin.com/in/yaheli-azani/" target="_blank" rel="noopener"><img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32"></a>
+      </div>
+    </div>
+    <p class="fine-print">© 2026 Yaheli Azani</p>
+  </footer>
+</body>
+</html>

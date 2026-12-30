@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NobleReach Foundation | Yaheli Azani</title>
+  <meta name="description" content="Two AI tools I built as an applied AI intern: Venture Hub, which answers questions about 50+ ventures, and a chief-of-staff dashboard.">
+  <link rel="canonical" href="https://yaheli-azani.github.io/noblereach.html">
+
+  <!-- What shows up when someone shares the link -->
+  <meta property="og:title" content="NobleReach Foundation | Yaheli Azani">
+  <meta property="og:description" content="Two AI tools I built as an applied AI intern: Venture Hub, which answers questions about 50+ ventures, and a chief-of-staff dashboard.">
+  <meta property="og:image" content="https://yaheli-azani.github.io/images/share.jpg">
+  <meta property="og:url" content="https://yaheli-azani.github.io/noblereach.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#start">Skip to the project</a>
+
+  <header class="top-bar">
+    <nav class="wrap" aria-label="Main">
+      <a class="name" href="index.html">Yaheli Azani</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#about">About me</a></li>
+        <li><a href="index.html#resume">Resume</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero project-hero">
+      <div class="wrap">
+        <div class="intro">
+          <a class="back" href="index.html#projects">Back to all projects</a>
+          <h1>NobleReach Foundation</h1>
+          <p class="lede">I was an applied AI intern here in fall 2026. I shadowed the Chief Innovation Officer to find the slow parts of the day, then built two tools for them.</p>
+          <p>Both are private company tools, so I can’t show the code, the screens or the ventures. This page explains how they work instead.</p>
+        </div>
+
+        <!-- Each picture links to one of the two tools -->
+        <div class="tiles">
+          <a href="#venture-hub"><img src="images/plane.svg" alt="" width="480" height="320"><span>Venture Hub</span></a>
+          <a href="#dashboard"><img src="images/mountains.svg" alt="" width="480" height="320"><span>Chief-of-staff dashboard</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="venture-hub" class="band">
+      <div class="wrap" id="start">
+        <div class="head">
+          <h2>Venture Hub</h2>
+          <p class="stack">Python / Smartsheet API / SharePoint / Claude Gov / MCP</p>
+        </div>
+
+        <div class="row">
+          <div class="words">
+            <p>NobleReach has <b>50+ ventures</b> in its portfolio. The facts about them sat in different systems, and finding one answer could take up to 20 minutes.</p>
+            <p>With Venture Hub you ask in <b>plain English</b>, about one venture or all of them, and get an answer in <b>under a minute</b>.</p>
+          </div>
+          <div class="bars">
+            <p>Before: up to 20 minutes</p>
+            <p class="after">Venture Hub: under 1 minute</p>
+          </div>
+        </div>
+
+        <h3>How it works</h3>
+        <div class="row">
+          <ol class="steps">
+            <li><b>The rows move.</b> A Python job uses the Smartsheet API to copy 2,000+ rows into SharePoint, and updates them when something changes.</li>
+            <li><b>Claude gets access.</b> Claude Gov reads SharePoint through the Microsoft 365 connector, which runs on the Model Context Protocol (MCP).</li>
+            <li><b>You ask.</b> Claude finds the facts and answers in under a minute.</li>
+          </ol>
+          <table class="board">
+            <caption>Departures</caption>
+            <thead>
+              <tr><th scope="col">From</th><th scope="col">To</th><th scope="col">Carried by</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Smartsheet Gov</td><td>SharePoint</td><td>Python and the Smartsheet API</td></tr>
+              <tr><td>SharePoint</td><td>Claude Gov</td><td>Microsoft 365 connector (MCP)</td></tr>
+              <tr><td>Claude Gov</td><td>You</td><td>Plain English</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Why I built it this way</h3>
+        <div class="reasons">
+          <div>
+            <h4>Why copy Smartsheet into SharePoint?</h4>
+            <p>Smartsheet Gov can’t connect to Claude, but SharePoint can. The Smartsheet API gave me a way to get the rows there.</p>
+          </div>
+          <div>
+            <h4>Why Claude Gov?</h4>
+            <p>Some of the data is controlled (CUI), and some of it is intellectual property. The tool had to follow the rules for both.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="band tint">
+      <div class="wrap">
+        <div class="head">
+          <h2>Chief-of-staff dashboard</h2>
+          <p class="stack">AI triage / Multi-agent debate</p>
+        </div>
+
+        <div class="row">
+          <div class="words">
+            <p>The Chief Innovation Officer gets <b>100+ emails and messages a day</b>. The dashboard reads them and sorts them into five views:</p>
+            <ul class="list">
+              <li>Due soon</li>
+              <li>Fits current goals</li>
+              <li>Needs attention</li>
+              <li>What the team is saying</li>
+              <li>Today’s schedule</li>
+            </ul>
+            <p>It saved <b>8 hours a week</b>. In a 40-hour week, that’s a full day.</p>
+          </div>
+          <figure class="panel" style="background: linear-gradient(to top, #1b5e36 40px, var(--sky) 0)">
+            <svg viewBox="0 0 480 280" role="img" aria-label="A 40-hour week drawn as five mountains, one for each day, with eight marks under each. The fifth mountain is only an outline: eight hours saved every week.">
+              <defs>
+                <!-- The eight hours of one day -->
+                <path id="day" d="M3 227h89.2" fill="none" stroke-width="18" stroke-dasharray="9.4 2"/>
+              </defs>
+              <text class="big" x="2" y="22" fill="#0d2344">8 hours saved, every week</text>
+
+              <!-- Monday to Thursday -->
+              <path d="M144 82L208 210H80ZM336 82L400 210H272Z" fill="#4a8fb0"/>
+              <path d="M48 70L112 210H-16ZM240 70L304 210H176Z" fill="#2c6e8f"/>
+              <path d="M48 70L65 108L57 101L51 115L46 100L39 113L31 108ZM240 70L257 108L249 101L243 115L238 100L231 113L223 108ZM144 82L161 117L153 111L147 123L142 110L135 122L127 117ZM336 82L353 117L345 111L339 123L334 110L327 122L319 117Z" fill="#fff"/>
+
+              <!-- Friday, saved -->
+              <path d="M432 70L480 210H384Z" fill="#fff" fill-opacity=".45" stroke="#000" stroke-width="2.4" stroke-dasharray="7 6"/>
+              <text x="432" y="180" text-anchor="middle">saved</text>
+
+              <!-- Forty hours, eight a day. The ground runs past the edges so it fills the whole panel. -->
+              <path d="M-200 210H700V700H-200Z" fill="#1b5e36"/>
+              <g stroke="#d1dfd7">
+                <use href="#day"/>
+                <use href="#day" x="96"/>
+                <use href="#day" x="192"/>
+                <use href="#day" x="288"/>
+                <use href="#day" x="384" stroke="#ffd43b"/>
+              </g>
+              <g text-anchor="middle" fill="#fff">
+                <text class="big" x="48" y="268">Mon</text>
+                <text class="big" x="144" y="268">Tue</text>
+                <text class="big" x="240" y="268">Wed</text>
+                <text class="big" x="336" y="268">Thu</text>
+                <text class="big" x="432" y="268" fill="#ffd43b">Fri</text>
+              </g>
+            </svg>
+            <figcaption>A 40-hour week as five climbs, with a mark for every hour. The dashboard takes one whole climb away.</figcaption>
+          </figure>
+        </div>
+
+        <h3>The debate</h3>
+        <div class="row">
+          <div class="words">
+            <p>For big decisions, the dashboard has a <b>board of four AI agents</b>. Each one plays a different persona, and they argue the options from different angles.</p>
+          </div>
+          <figure class="panel" style="background: #12344d">
+            <svg viewBox="0 0 480 262" role="img" aria-label="Four campers sit around a fire at night, each with their own speech bubble. The fire is labeled: one big decision.">
+              <defs>
+                <g id="camper">
+                  <circle r="13"/>
+                  <path d="M-21 46C-21 14 21 14 21 46Z"/>
+                </g>
+              </defs>
+              <path d="M-200 214C40 160 440 160 700 214V700H-200Z" fill="#1b5e36"/>
+
+              <!-- What each camper says -->
+              <path d="M16 34H116V94H74L64 110L58 94H16ZM128 4H228V64H172L158 108L152 64H128ZM252 4H352V64H328L322 108L308 64H252ZM364 34H464V94H422L416 110L406 94H364Z" fill="#fff"/>
+              <g fill="none" stroke-width="7" stroke-linecap="round">
+                <path d="M32 54H100M32 73H80" stroke="#d99b00"/>
+                <path d="M144 24H212M144 43H190" stroke="#f0701a"/>
+                <path d="M268 24H336M268 43H306" stroke="#1f5fd6"/>
+                <path d="M380 54H448M380 73H436" stroke="#cf3222"/>
+              </g>
+
+              <!-- The campers -->
+              <use href="#camper" x="62" y="138" fill="#ffd43b"/>
+              <use href="#camper" x="156" y="142" fill="#f58426"/>
+              <use href="#camper" x="324" y="142" fill="#8ecdf2"/>
+              <use href="#camper" x="418" y="138" fill="#ff9c8a"/>
+
+              <!-- The fire -->
+              <path d="M212 204L268 188M212 188L268 204" stroke="#6b3d1e" stroke-width="9" stroke-linecap="round"/>
+              <path d="M240 112C266 140 272 156 268 170C264 188 252 194 240 194S216 188 212 170C209 158 218 148 226 138C228 146 232 150 236 152C238 140 236 126 240 112Z" fill="#f58426"/>
+              <path d="M240 152C252 166 256 172 254 180C252 190 246 194 240 194S228 190 226 180C224 172 230 166 234 162C236 166 237 168 239 169C240 163 239 159 240 152Z" fill="#ffd43b"/>
+              <text class="big" x="240" y="240" text-anchor="middle" fill="#fff">One big decision</text>
+            </svg>
+            <figcaption>Like a debate around a campfire: four personas, one decision.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Next project">
+      <a class="wrap" href="schooly.html"><span>Next project</span> Schooly</a>
+    </nav>
+  </main>
+
+  <footer id="connect" class="connect">
+    <div class="wrap">
+      <h2>Connect with me</h2>
+      <a href="tel:+19172262448">(917) 226-2448</a>
+      <a href="mailto:azaniyaheli@gmail.com">azaniyaheli@gmail.com</a>
+      <div class="icons">
+        <a class="icon" href="https://github.com/yaheli-azani" target="_blank" rel="noopener"><img src="images/github.svg" alt="GitHub" width="32" height="32"></a>
+        <a class="icon" href="https://www.linkedin.com/in/yaheli-azani/" target="_blank" rel="noopener"><img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32"></a>
+      </div>
+    </div>
+    <p class="fine-print">© 2026 Yaheli Azani</p>
+  </footer>
+</body>
+</html>

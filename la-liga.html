@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Liga predictor | Yaheli Azani</title>
+  <meta name="description" content="A model I built to predict La Liga matches. It got 59.5% of the 2024–25 season right.">
+  <link rel="canonical" href="https://yaheli-azani.github.io/la-liga.html">
+
+  <!-- What shows up when someone shares the link -->
+  <meta property="og:title" content="La Liga predictor | Yaheli Azani">
+  <meta property="og:description" content="A model I built to predict La Liga matches. It got 59.5% of the 2024–25 season right.">
+  <meta property="og:image" content="https://yaheli-azani.github.io/images/share.jpg">
+  <meta property="og:url" content="https://yaheli-azani.github.io/la-liga.html">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#start">Skip to the project</a>
+
+  <header class="top-bar">
+    <nav class="wrap" aria-label="Main">
+      <a class="name" href="index.html">Yaheli Azani</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#about">About me</a></li>
+        <li><a href="index.html#resume">Resume</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero project-hero">
+      <div class="wrap">
+        <div class="intro">
+          <a class="back" href="index.html#projects">Back to all projects</a>
+          <h1>La Liga predictor</h1>
+          <p class="lede">A model that predicts La Liga matches: home win, draw or away win. It got 59.5% of the 2024–&NoBreak;25 season right.</p>
+          <p>I like soccer, and La Liga is my favorite professional league.</p>
+          <dl class="specs">
+            <div><dt>When</dt><dd>June to September 2025</dd></div>
+            <div><dt>Built with</dt><dd>Python, XGBoost, scikit-learn, Pandas and Streamlit</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="button yellow" href="#demo">Watch the demo</a>
+            <a class="button" href="https://github.com/yaheli-azani/La-Liga-Outcome-Prediction-System" target="_blank" rel="noopener">View the code</a>
+          </div>
+        </div>
+        <div class="art" style="background-image: url('images/soccer.svg')"></div>
+      </div>
+    </section>
+
+    <section id="start" class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>What the model looks at</h2>
+        </div>
+        <div class="row">
+          <div class="words">
+            <p>A script downloads <b>20 seasons</b> of results, shots, cards and betting odds. For each match it works out <b>24 numbers</b>.</p>
+            <p>Each team gets nine, all from its last 10 games: goals scored and conceded, win rate, shots, shots on target, corners, fouls, and yellow and red cards. In the averages, recent games count more.</p>
+            <p>An <b>XGBoost</b> model learns from all 24.</p>
+          </div>
+          <figure class="panel pitch">
+            <svg viewBox="0 0 480 352" role="img" aria-label="24 numbers for every match, drawn as soccer shirts: nine for the home team’s last 10 games, nine for the away team’s last 10 games, three for past matches between the two teams, and three for what the betting odds imply.">
+              <defs>
+                <pattern id="shirt" x="58" y="44" width="46" height="40" patternUnits="userSpaceOnUse">
+                  <path d="M16 3L7 8l-3 10 7 2 1-3v18h22V17l1 3 7-2-3-10L30 3c-2 4-12 4-14 0Z" fill="#fff"/>
+                </pattern>
+              </defs>
+              <text class="big" x="0" y="22" fill="#fff">24 numbers for every match</text>
+
+              <!-- One shirt is 46 wide, so nine shirts are 414 and three are 138 -->
+              <g fill="url(#shirt)">
+                <rect x="58" y="44" width="414" height="40"/>
+                <rect x="58" y="124" width="414" height="40"/>
+                <rect x="58" y="204" width="138" height="40"/>
+                <rect x="58" y="284" width="138" height="40"/>
+              </g>
+              <g fill="#ffd43b">
+                <text class="count" x="0" y="88">9</text>
+                <text class="count" x="0" y="168">9</text>
+                <text class="count" x="0" y="248">3</text>
+                <text class="count" x="0" y="328">3</text>
+              </g>
+              <g fill="#fff">
+                <text x="62" y="102">The home team’s last 10 games</text>
+                <text x="62" y="182">The away team’s last 10 games</text>
+                <text x="62" y="262">Past matches between the two teams</text>
+                <text x="62" y="342">What the betting odds imply</text>
+              </g>
+            </svg>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band tint">
+      <div class="wrap">
+        <div class="head">
+          <h2>How I tested it</h2>
+        </div>
+        <div class="row">
+          <div class="words">
+            <p>The model <b>only trains on seasons before the one it predicts</b>, so it never sees a result early.</p>
+            <p>I started with 2006–&NoBreak;07 and moved forward one season at a time, training it again before each one. By the last test it had <b>19 seasons</b> to learn from.</p>
+          </div>
+
+          <!-- script.js colors the seasons when the slider moves -->
+          <figure class="season-test">
+            <ol class="seasons">
+              <li>05–06</li><li>06–07</li><li>07–08</li><li>08–09</li><li>09–10</li>
+              <li>10–11</li><li>11–12</li><li>12–13</li><li>13–14</li><li>14–15</li>
+              <li>15–16</li><li>16–17</li><li>17–18</li><li>18–19</li><li>19–20</li>
+              <li>20–21</li><li>21–22</li><li>22–23</li><li>23–24</li><li>24–25</li>
+            </ol>
+            <label for="season">Drag to step through the tests</label>
+            <input id="season" type="range" min="1" max="19" value="19">
+            <figcaption aria-live="polite"><span class="learn">Learn from 19 seasons</span> <span class="test">Then predict 24–25</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>The result</h2>
+        </div>
+        <div class="row">
+          <div class="words">
+            <p>It called <b>226 of the 380 matches</b> right, which is <b>59.5%</b>. The F1 score, weighted across the three outcomes, was 0.526.</p>
+          </div>
+          <figure class="panel pitch">
+            <svg viewBox="0 0 480 240" role="img" aria-label="A goal net with 380 squares, one for each match. 226 are filled because the model called them right. 154 are empty.">
+              <defs>
+                <!-- One square of the net. 38 across and 10 down makes 380. -->
+                <pattern id="called" x="24" y="14" width="11.3684" height="15.2" patternUnits="userSpaceOnUse">
+                  <rect width="11.3684" height="15.2" fill="#ffd43b" stroke="#123f24" stroke-width="1.6"/>
+                </pattern>
+                <pattern id="missed" x="24" y="14" width="11.3684" height="15.2" patternUnits="userSpaceOnUse">
+                  <rect width="11.3684" height="15.2" fill="#123f24" stroke="#fff" stroke-opacity=".5" stroke-width="1.2"/>
+                </pattern>
+              </defs>
+              <rect x="24" y="14" width="432" height="152" fill="url(#missed)"/>
+              <!-- Five full rows of 38, plus 36 in the next row, makes 226 -->
+              <path d="M24 14H456V90H433.3V105.2H24Z" fill="url(#called)"/>
+              <path d="M18 172V8H462V172" fill="none" stroke="#fff" stroke-width="10"/>
+              <path d="M-200 173H680" stroke="#fff" stroke-width="4"/>
+              <rect x="18" y="199" width="17" height="17" fill="#ffd43b"/>
+              <text class="big" x="44" y="215" fill="#fff">226 called right</text>
+              <rect x="291" y="200" width="15" height="15" fill="#123f24" stroke="#fff" stroke-width="2"/>
+              <text class="big" x="316" y="215" fill="#fff">154 missed</text>
+            </svg>
+            <figcaption>Each square in the net is one of the 380 matches in the 2024–&NoBreak;25 season.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="band tint">
+      <div class="wrap">
+        <div class="head">
+          <h2>The app</h2>
+          <p>I built it with Streamlit. Pick two teams, and it shows the chance of a home win, a draw and an away win. It’s 19 seconds long, with no sound.</p>
+        </div>
+        <video controls muted playsinline preload="metadata" poster="images/la-liga-demo.webp" width="1280" height="640">
+          <source src="videos/la-liga-demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Next project">
+      <a class="wrap" href="noblereach.html"><span>Next project</span> NobleReach Foundation</a>
+    </nav>
+  </main>
+
+  <footer id="connect" class="connect">
+    <div class="wrap">
+      <h2>Connect with me</h2>
+      <a href="tel:+19172262448">(917) 226-2448</a>
+      <a href="mailto:azaniyaheli@gmail.com">azaniyaheli@gmail.com</a>
+      <div class="icons">
+        <a class="icon" href="https://github.com/yaheli-azani" target="_blank" rel="noopener"><img src="images/github.svg" alt="GitHub" width="32" height="32"></a>
+        <a class="icon" href="https://www.linkedin.com/in/yaheli-azani/" target="_blank" rel="noopener"><img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32"></a>
+      </div>
+    </div>
+    <p class="fine-print">© 2026 Yaheli Azani</p>
+  </footer>
+</body>
+</html>

@@ -1,265 +1,375 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yaheli Azani | Portfolio</title>
-    <link rel="icon" href="icon.jpg" type="image/jpeg">
-    <link rel="icon" href="profile-2.jpg" type="image/jpeg">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=1">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yaheli Azani | Portfolio</title>
+  <meta name="description" content="I’m a junior studying computer science at the University of Maryland. I build AI tools that save people time, and I’m looking for internships and full-time opportunities.">
+  <link rel="canonical" href="https://yaheli-azani.github.io/">
+
+  <!-- What shows up when someone shares the link -->
+  <meta property="og:title" content="Yaheli Azani">
+  <meta property="og:description" content="Computer science student at the University of Maryland. I build AI tools that save people time.">
+  <meta property="og:image" content="https://yaheli-azani.github.io/images/share.jpg">
+  <meta property="og:url" content="https://yaheli-azani.github.io/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#projects">Skip to my projects</a>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#">YA</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </div>
+  <header class="top-bar">
+    <nav class="wrap" aria-label="Main">
+      <a class="name" href="#home">Yaheli Azani</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#about">About me</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
     </nav>
+  </header>
 
-    <header id="home" class="hero-section d-flex align-items-center text-white">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-md-7">
-                    <h1 class="display-4 fw-bold">Hi, I'm <span class="text-primary-custom title-name">Yaheli!</span></h1>
-                    <h3 class="fw-light mb-4">So nice to meet you! I study Computer Science at UMD and 
-                        here's a little bit about me: </h3>
-                    <p class="lead mb-4">I am currently a sophomore majoring in Computer Science at the
-                        University of Maryland and it has been quite the ride! My focus is on machine learning, 
-                        and I use different coding languages (such as Java and Python) to solve complex 
-                        problems. I am constantly exploring new technologies in this field of machine learning,
-                         which is rapidly evolving and has an immense influence on lives. I am eager to expand 
-                         and apply my skills and knowledge to solve real-world problems. - <em>Yaheli Azani</em></p>
-                    <a href="#projects" class="btn btn-primary btn-lg custom-btn me-2">View My Work</a>
-                    <a href="https://github.com/yaheli-azani" target="_blank" class="btn btn-outline-light btn-lg custom-btn">
-                        <i class="fab fa-github"></i> GitHub
-                    </a>
-                </div>
-                <div class="col-md-5 text-center mt-4 mt-md-0">
-                    <div class="profile-img-container">
-                        <img src="profile-2.jpg" alt="Yaheli Azani" class="img-fluid profile-pic">
-                    </div>
-                </div>
-            </div>
+  <main>
+    <section id="home" class="hero">
+      <div class="wrap">
+        <div class="intro">
+          <h1>Hi, I’m <span>Yaheli!</span></h1>
+          <p class="lede">So nice to meet you! I’m a junior studying computer science at the University of Maryland. I build AI tools that save people time, and I’m looking for internships and full-time opportunities.</p>
+          <p class="more">It has been quite the ride! My focus is on machine learning, and I use languages like Java and Python to solve complex problems. I’m constantly exploring new technologies in this field, which is evolving fast and has an immense influence on people’s lives. I’m eager to expand my skills and apply them to real-world problems. At my last internship, finding an answer could take 20 minutes. I built a tool that does it in under one.</p>
+          <div class="actions">
+            <a class="button yellow" href="resume.pdf">View my resume</a>
+            <a class="button" href="#projects">See my projects</a>
+            <a class="icon" href="https://github.com/yaheli-azani" target="_blank" rel="noopener"><img src="images/github.svg" alt="GitHub" width="26" height="26"></a>
+            <a class="icon" href="https://www.linkedin.com/in/yaheli-azani/" target="_blank" rel="noopener"><img src="images/linkedin.svg" alt="LinkedIn" width="26" height="26"></a>
+          </div>
         </div>
-    </header>
 
-    <section id="about" class="py-5">
-        <div class="container">
-            <h2 class="section-title text-center mb-5">About Me</h2>
-            <div class="row justify-content-center">
-                <div class="col-md-8 text-center">
-                    <p class="text-muted lead mb-4">
-                        As a child, my life revolved around moving from place to place, which really felt 
-                        like an adventure. I lived in five different countries, growing up surrounded by 
-                        fascinating cultures and people. This upbringing instilled in me a deep curiosity 
-                        about the world and a strong ability to connect with those around me. It also 
-                        created an inner desire to understand how things work on a fundamental level, 
-                        and how I could use similarities to bridge differences. I have always been fascinated 
-                        by technology, from newly released iPhones to desktop computers, and I spent much 
-                        of my time learning about these technological developments. Curiosity has always 
-                        been my engine. I believe the future is the present. Thus, I was fascinated by the 
-                        notion of machine learning and the idea that a computer could learn, feel and even 
-                        connect like a real person.
-                    </p>
-
-                    <p class="text-muted lead mb-4">
-
-                        I would also like to shatter your prejudice. Yes, I do love technology and computers, 
-                        but I am also a great fan of sports, both playing and following. My favorite sport is 
-                        basketball, which has always been a passion of mine. I enjoy working out, traveling the 
-                        world, hiking, cooking, and music. I also love languages and learning about other 
-                        cultures, as I am fluent in both English and Hebrew, and I am currently learning Spanish. 
-                        I hope to pursue a path that allows me to continue seeing the world and its diverse cultures, 
-                        while making a positive impact wherever I am. 
-                    </p>
-
-                    <p class="text-muted lead mb-4">
-                        If you browse this page and have questions or want to connect, 
-                        please <a href="#contact">reach out!</a>
-                    </p>
-
-                    <p class="text-muted lead mb-4">
-                        I would love to hear from you.
-                    </p>
-
-                    <button class="btn btn-outline-primary custom-btn" type="button" data-bs-toggle="collapse" data-bs-target="#resumeViewer" aria-expanded="false" aria-controls="resumeViewer">
-                        <i class="fas fa-file-pdf me-2"></i> View Resume
-                    </button>
-
-                    <div class="collapse mt-4" id="resumeViewer">
-                        <div class="card card-body shadow-sm">
-                            <div class="ratio ratio-1x1 resume-container">
-                                <embed src="resume.pdf" type="application/pdf" width="100%" height="100%">
-                            </div>
-                            <div class="mt-2">
-                                <small class="text-muted">Can't see the PDF? <a href="resume.pdf" target="_blank" class="text-decoration-none">Download it here</a>.</small>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
+        <figure class="portrait">
+          <div class="frame">
+            <img src="images/me.webp" alt="Yaheli Azani, smiling" width="460" height="490" fetchpriority="high">
+          </div>
+          <figcaption><b>Why the mountains and basketballs?</b> I explained my work below with things I love: travel, hiking, cooking, soccer and basketball.</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section id="projects" class="py-5 bg-light">
-    <div class="container">
-        <h2 class="section-title text-center mb-5">Featured Projects</h2>
-        <div class="row g-4">
-            
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100 shadow-sm project-card">
-                    <div class="card-body">
-                        <h5 class="card-title fw-bold">La Liga Match Predictor</h5>
-                        <h6 class="card-subtitle mb-2 text-primary-custom">Python / XGBoost / Streamlit</h6>
-                        <p class="card-text">
-                            A Machine Learning application that predicts football match outcomes. 
-                            It processes 20 years of historical data to engineer rolling-form 
-                            features and uses an <strong>XGBoost Classifier</strong> to calculate win probabilities. 
-                            Includes a <strong>Streamlit</strong> dashboard for visualizing real-time odds.
-                        </p>
-                    </div>
-                    <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
-                        <a href="https://github.com/yaheli-azani/La-Liga-Outcome-Prediction-System" target="_blank" class="btn btn-sm btn-outline-dark">View Code</a>
-                        <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#demoModal1">
-                            <i class="fas fa-play-circle me-1"></i> Watch Demo
-                        </button>
-                    </div>
-                </div>
+    <!-- The charts are SVG pictures on a grid 480 wide. They sit in this file, not in images/, so their words can use the site's font. -->
+    <section id="projects" class="band tint">
+      <div class="wrap">
+        <div class="head">
+          <h2>Projects</h2>
+          <p>Two tools I built at NobleReach, and two projects of my own.</p>
+        </div>
+
+        <!-- Venture Hub: travel -->
+        <article class="card">
+          <div class="card-text">
+            <h3>Venture Hub</h3>
+            <p class="stack">Python / Smartsheet API / SharePoint / Claude Gov / MCP</p>
+            <p>At NobleReach Foundation, facts about <b>50+ ventures</b> sat in different systems, and finding one answer could take up to 20 minutes. With Venture Hub you ask in <b>plain English</b>, about one venture or all of them, and get an answer in <b>under a minute</b>.</p>
+            <div class="bars">
+              <p>Before: up to 20 minutes</p>
+              <p class="after">Venture Hub: under 1 minute</p>
             </div>
-
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100 shadow-sm project-card">
-                    <div class="card-body">
-                        <h5 class="card-title fw-bold">AI Socratic Tutor</h5>
-                        <h6 class="card-subtitle mb-2 text-primary-custom">Python / RAG / Pinecone</h6>
-                        <p class="card-text">
-                           An intelligent tutoring API that ingests PDF class notes into a 
-                           <strong>Pinecone</strong> vector database. It uses 
-                           <strong>Retrieval-Augmented Generation (RAG)</strong> and 
-                           OpenAI's GPT-4o to answer student questions, guiding them with context 
-                           from their specific course material and not just giving out the answers.
-                        </p>
-                    </div>
-                    <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
-                        <a href="https://github.com/yaheli-azani/RAG-AI-project" target="_blank" class="btn btn-sm btn-outline-dark">View Code</a>
-                        <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#demoModal2">
-                            <i class="fas fa-play-circle me-1"></i> Watch Demo
-                        </button>
-                    </div>
-                </div>
+            <div class="links">
+              <a class="button blue" href="noblereach.html#venture-hub">How it works</a>
             </div>
+          </div>
+          <figure class="panel" style="background: var(--blue)">
+            <svg viewBox="0 0 480 262" role="img" aria-label="A flight map. There is no direct flight from Smartsheet Gov to Claude Gov, so a Python job carries 2,000+ rows to SharePoint, and Claude picks them up there.">
+              <defs>
+                <path id="plane" fill="#ffd43b" d="M22 0C22-4 16-5 10-5L-2-20H-9L-3-5H-13L-18-11H-23L-19 0L-23 11H-18L-13 5H-3L-9 20H-2L10 5C16 5 22 4 22 0Z"/>
+              </defs>
 
-            <div class="col-md-6 col-lg-4">
-                <div class="card h-100 shadow-sm project-card">
-                    <div class="card-body">
-                        <h5 class="card-title fw-bold">Portfolio Website</h5>
-                        <h6 class="card-subtitle mb-2 text-primary-custom">HTML / Bootstrap / CSS</h6>
-                        <p class="card-text">
-                            A fully responsive personal portfolio website hosted on GitHub Pages. 
-                            Designed with Bootstrap and custom CSS for a modern aesthetic, 
-                            featuring smooth scrolling and mobile-optimized navigation.
-                        </p>
-                    </div>
-                    <div class="card-footer bg-transparent border-0 d-flex justify-content-between">
-                        <a href="https://github.com/yaheli-azani/yaheli-azani.github.io" target="_blank" 
-                        class="btn btn-sm btn-outline-dark">View Code</a>
-                    </div>
-                </div>
+              <!-- No direct flight -->
+              <path d="M50 196H160M320 196H430" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 8" stroke-opacity=".75"/>
+              <text x="240" y="202" text-anchor="middle" fill="#fff">No direct flight</text>
+
+              <!-- The connecting flight -->
+              <path d="M36 184C56 116 130 74 224 66M256 66C350 74 424 116 444 180" fill="none" stroke="#ffd43b" stroke-width="4"/>
+              <use href="#plane" transform="translate(62 137) rotate(-50)"/>
+              <use href="#plane" transform="translate(420 135) rotate(51)"/>
+
+              <!-- The three stops -->
+              <g fill="#1f5fd6" stroke="#fff" stroke-width="6">
+                <circle cx="32" cy="196" r="8"/>
+                <circle cx="240" cy="64" r="8"/>
+                <circle cx="448" cy="196" r="8"/>
+              </g>
+              <g fill="#fff">
+                <text class="big" x="0" y="244">Smartsheet Gov</text>
+                <text class="big" x="240" y="34" text-anchor="middle">SharePoint</text>
+                <text class="big" x="480" y="244" text-anchor="end">Claude Gov</text>
+                <text y="34"><tspan x="0">A Python job</tspan><tspan x="0" dy="1.25em">carries 2,000+</tspan><tspan x="0" dy="1.25em">rows over</tspan></text>
+                <text y="34" text-anchor="end"><tspan x="480">Claude picks</tspan><tspan x="480" dy="1.25em">them up there</tspan></text>
+              </g>
+            </svg>
+            <figcaption>Smartsheet can’t connect to Claude, but SharePoint can. So the data takes a connecting flight, and a new one leaves whenever something changes.</figcaption>
+          </figure>
+        </article>
+
+        <!-- Chief-of-staff dashboard: hiking -->
+        <article class="card">
+          <div class="card-text">
+            <h3>Chief-of-staff dashboard</h3>
+            <p class="stack">AI triage / Multi-agent debate</p>
+            <p>NobleReach’s Chief Innovation Officer gets <b>100+ emails and messages a day</b>. The dashboard reads them and sorts them into five views. For big decisions, <b>four AI personas</b> argue the options from different angles.</p>
+            <div>
+              <div class="hours" style="--saved: 8"></div>
+              <p class="small"><b>8 hours saved every week</b>, out of a 40-hour week.</p>
             </div>
+            <div class="links">
+              <a class="button blue" href="noblereach.html#dashboard">How it works</a>
+            </div>
+          </div>
+          <figure class="panel" style="background: linear-gradient(to top, var(--green) 40px, var(--sky) 0)">
+            <svg viewBox="0 0 480 318" role="img" aria-label="A trail sign with five boards: due soon, fits current goals, needs attention, what the team is saying, and today’s schedule. 100+ messages a day arrive on the trail.">
+              <defs>
+                <g id="letter">
+                  <rect x="-15" y="-10" width="30" height="20" fill="#fff"/>
+                  <path d="M-15-10L0 3L15-10" fill="none" stroke="#000" stroke-width="2.2"/>
+                </g>
+              </defs>
 
-        </div>
-    </div>
-</section>
+              <!-- Mountains and the hill. They run past the edges so they fill the whole panel. -->
+              <path d="M12 206L142 330H-118Z" fill="#2c6e8f"/>
+              <path d="M12 206L47 239L30 233L16 249L0 232L-14 244L-26 242Z" fill="#fff"/>
+              <path d="M484 86L664 330H304Z" fill="#4a8fb0"/>
+              <path d="M484 86L526 143L506 132L492 153L476 131L460 149L442 143Z" fill="#fff"/>
+              <path d="M-200 300C40 252 340 252 700 292V700H-200Z" fill="#23813f"/>
 
-    <section id="contact" class="py-5 text-white bg-dark">
-    <div class="container text-center">
-        <h2 class="mb-4">Connect With Me</h2>
-        <div class="mb-3">
-            <a href="tel:+19177275231" class="contact-link text-white text-decoration-none fs-5">
-                <i class="fas fa-phone-alt text-primary-custom me-2 fa-rotate-90"></i> +1 (917) 727-5231
-            </a>
-        </div>
-        <div class="mb-4">
-            <a href="mailto:azaniyaheli@gmail.com" class="contact-link text-white text-decoration-none fs-5">
-            <i class="fas fa-envelope text-primary-custom me-2"></i> azaniyaheli@gmail.com
-            </a>
-        </div>
-        <div class="mt-5 social-icons">
-            <a href="https://github.com/yaheli-azani" class="text-white mx-3" target="_blank"><i class="fab fa-github fa-2x"></i></a>
-            <a href="https://www.linkedin.com/in/yaheli-azani/" class="text-white mx-3" target="_blank"><i class="fab fa-linkedin fa-2x"></i></a>
-        </div>
-    </div>
+              <!-- The sign -->
+              <rect x="236" y="0" width="16" height="296" fill="#4a2c14"/>
+              <path d="M210 10H362l20 20-20 20H210ZM291 57H77l-20 20 20 20H291ZM210 104H406l20 20-20 20H210ZM291 151H45l-20 20 20 20H291ZM210 198H414l20 20-20 20H210Z" fill="#ffd43b"/>
+              <g text-anchor="middle">
+                <text x="302" y="36">Due soon</text>
+                <text x="168" y="83">Fits current goals</text>
+                <text x="322" y="130">Needs attention</text>
+                <text x="152" y="177">What the team is saying</text>
+                <text x="326" y="224">Today’s schedule</text>
+              </g>
+
+              <!-- Messages coming up the trail -->
+              <path d="M-60 316C20 310 90 306 140 300S206 292 228 292" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="1 10" stroke-linecap="round"/>
+              <use href="#letter" transform="translate(30 296) rotate(-8)"/>
+              <use href="#letter" transform="translate(92 290) rotate(6)"/>
+              <use href="#letter" transform="translate(154 282) rotate(-7)"/>
+              <text x="268" y="292" fill="#fff">100+ messages a day</text>
+            </svg>
+            <figcaption>Like the sign at the start of a trail: every message gets pointed to one of five views.</figcaption>
+          </figure>
+        </article>
+
+        <!-- Schooly: cooking -->
+        <article class="card">
+          <div class="card-text">
+            <h3>Schooly</h3>
+            <p class="stack">Python / FastAPI / LangChain / OpenAI / Pinecone</p>
+            <p>A tutor that <b>only knows what the teacher uploaded</b>. Ask about a concept and it answers from the class notes. Ask something that sounds like homework and it gives you a hint. If the notes don’t cover it, it says so.</p>
+            <p>It started as a friend’s business idea, and I thought it would be a good project to learn from. I stress-tested it at <b>50+ classes, 500+ students and 100,000+ passages</b>.</p>
+            <div class="links">
+              <a class="button blue" href="schooly.html">How it works</a>
+              <a class="button line" href="schooly.html#demo">Watch the demo</a>
+              <a class="button line" href="https://github.com/yaheli-azani/RAG-AI-project" target="_blank" rel="noopener">View the code</a>
+            </div>
+          </div>
+          <figure class="panel" style="background: var(--red)">
+            <figcaption class="panel-title">Recipe for one good answer</figcaption>
+            <ol class="recipe">
+              <li><img src="images/recipe-chop.svg" alt="" width="190" height="96"><b>1. Chop</b> Cut the teacher’s PDFs into passages of about 1,000 characters.</li>
+              <li><img src="images/recipe-store.svg" alt="" width="190" height="96"><b>2. Store</b> Keep every class in its own jar, so they never mix.</li>
+              <li><img src="images/recipe-pick.svg" alt="" width="190" height="96"><b>3. Pick</b> For each question, take the three closest passages from that class.</li>
+              <li><img src="images/recipe-serve.svg" alt="" width="190" height="96"><b>4. Serve</b> Answer from the notes. If it sounds like homework, serve a hint.</li>
+            </ol>
+          </figure>
+        </article>
+
+        <!-- La Liga predictor: soccer -->
+        <article class="card">
+          <div class="card-text">
+            <h3>La Liga predictor</h3>
+            <p class="stack">Python / XGBoost / scikit-learn / Streamlit</p>
+            <p>La Liga is my favorite professional soccer league, so I built a model that predicts its matches: home win, draw or away win. After training on <b>19 seasons</b>, it got <b>59.5% of the 2024–&NoBreak;25 season</b> right.</p>
+            <div class="links">
+              <a class="button blue" href="la-liga.html">How it works</a>
+              <a class="button line" href="la-liga.html#demo">Watch the demo</a>
+              <a class="button line" href="https://github.com/yaheli-azani/La-Liga-Outcome-Prediction-System" target="_blank" rel="noopener">View the code</a>
+            </div>
+          </div>
+          <figure class="panel pitch">
+            <svg viewBox="0 0 480 240" role="img" aria-label="A goal net with 380 squares, one for each match. 226 are filled because the model called them right. 154 are empty.">
+              <defs>
+                <!-- One square of the net. 38 across and 10 down makes 380. -->
+                <pattern id="called" x="24" y="14" width="11.3684" height="15.2" patternUnits="userSpaceOnUse">
+                  <rect width="11.3684" height="15.2" fill="#ffd43b" stroke="#123f24" stroke-width="1.6"/>
+                </pattern>
+                <pattern id="missed" x="24" y="14" width="11.3684" height="15.2" patternUnits="userSpaceOnUse">
+                  <rect width="11.3684" height="15.2" fill="#123f24" stroke="#fff" stroke-opacity=".5" stroke-width="1.2"/>
+                </pattern>
+              </defs>
+              <rect x="24" y="14" width="432" height="152" fill="url(#missed)"/>
+              <!-- Five full rows of 38, plus 36 in the next row, makes 226 -->
+              <path d="M24 14H456V90H433.3V105.2H24Z" fill="url(#called)"/>
+              <path d="M18 172V8H462V172" fill="none" stroke="#fff" stroke-width="10"/>
+              <path d="M-200 173H680" stroke="#fff" stroke-width="4"/>
+              <rect x="18" y="199" width="17" height="17" fill="#ffd43b"/>
+              <text class="big" x="44" y="215" fill="#fff">226 called right</text>
+              <rect x="291" y="200" width="15" height="15" fill="#123f24" stroke="#fff" stroke-width="2"/>
+              <text class="big" x="316" y="215" fill="#fff">154 missed</text>
+            </svg>
+            <figcaption>Each square in the net is one of the 380 matches in the 2024–&NoBreak;25 season.</figcaption>
+          </figure>
+        </article>
+      </div>
     </section>
 
-    <footer class="py-3 text-center bg-black text-white-50">
-        <small>&copy; 2026 Yaheli Azani</small>
-    </footer>
-
-    <div class="modal fade" id="demoModal1" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-lg modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title">La Liga Predictor Demo</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body p-0">
-                    <div class="ratio ratio-16x9">
-                        <video controls class="w-100">
-                            <source src="laliga_demo.mp4" type="video/mp4">
-                            Your browser does not support the video.
-                        </video>
-                    </div>
-                </div>
-            </div>
+    <!-- Experience: basketball -->
+    <section id="experience" class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>Experience</h2>
         </div>
-    </div>
 
-    <div class="modal fade" id="demoModal2" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-lg modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title">AI RAG Tutor Demo</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body p-0">
-                    <div class="ratio ratio-16x9">
-                        <video controls class="w-100">
-                            <source src="ai_tutor_demo.mp4" type="video/mp4">
-                            Your browser does not support the video.
-                        </video>
-                    </div>
-                </div>
-            </div>
+        <article class="job">
+          <div>
+            <h3>NobleReach Foundation</h3>
+            <p class="role">Applied AI intern<br>Fall 2026</p>
+          </div>
+          <p>I shadowed the Chief Innovation Officer to find the slow parts of the day, then built two tools for them: <a href="noblereach.html">Venture Hub and the chief-of-staff dashboard</a>.</p>
+        </article>
+
+        <article class="job">
+          <div>
+            <h3>Ignite the Spark</h3>
+            <p class="role">Software and automation intern, Tel Aviv<br>June to August 2026</p>
+          </div>
+          <ul>
+            <li>
+              <!-- One ball is an hour. To change a count, change the width of the orange row: 40 for each ball. -->
+              <svg viewBox="0 0 800 80" aria-hidden="true">
+                <defs>
+                  <pattern id="ball" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <g transform="translate(20 20) rotate(-20) scale(.124)" fill="none" stroke="#000" stroke-width="11">
+                      <circle r="142" fill="#f58426"/>
+                      <path d="M-142 0H142M0-142V142M-100-100c58 56 58 144 0 200M100-100c-58 56-58 144 0 200"/>
+                    </g>
+                  </pattern>
+                  <pattern id="empty-ball" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <circle cx="20" cy="20" r="17" fill="none" stroke="#9aa8bd" stroke-width="2"/>
+                  </pattern>
+                </defs>
+                <rect width="800" height="80" fill="url(#empty-ball)"/>
+                <rect width="400" height="40" fill="url(#ball)"/>
+              </svg>
+              <b>10+ hours saved, out of a 40-hour week.</b> I automated the daily data collection for a community of 15,000+ members.
+            </li>
+            <li>
+              <svg viewBox="0 0 400 40" aria-hidden="true">
+                <rect width="400" height="40" fill="url(#empty-ball)"/>
+                <rect width="240" height="40" fill="url(#ball)"/>
+              </svg>
+              <b>60% less manual work.</b> A script reads invoices in Gmail and sends them to a billing dashboard.
+            </li>
+            <li><b>Startups matched to clients.</b> My tool used the Gemini API and Monday.com agents to evaluate startups and pair them with each request.</li>
+            <li><b>An AI handbook.</b> I wrote the company’s guide to using AI, with a calculator called Task Net Savings.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <div>
+            <h3>UMD TAMID Group</h3>
+            <p class="role">Tech project manager<br>Since August 2026</p>
+          </div>
+          <p>I ran a 12-week project with a team of student developers and met the client every week. We delivered on schedule.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="band tint">
+      <div class="wrap">
+        <div class="head">
+          <h2>About me</h2>
         </div>
+
+        <div class="about">
+          <div class="map-card">
+            <svg viewBox="0 0 480 214" role="img" aria-label="A map of the five places I’ve lived: LA, New York, London, Israel and Kenya.">
+              <image href="images/world.svg" width="480" height="214"/>
+              <g fill="#1f5fd6">
+                <circle cx="23.5" cy="84.6" r="7"/>
+                <circle cx="129.6" cy="66.1" r="7"/>
+                <circle cx="307" cy="36" r="7"/>
+                <circle cx="391" cy="91.7" r="7"/>
+                <circle cx="398.2" cy="178.8" r="7"/>
+              </g>
+              <text x="23.5" y="113" text-anchor="middle">LA</text>
+              <text x="142" y="73">New York</text>
+              <text x="295" y="42" text-anchor="end">London</text>
+              <text x="403" y="98">Israel</text>
+              <text x="410" y="185">Kenya</text>
+            </svg>
+            <p>The five places I’ve lived.</p>
+          </div>
+
+          <div class="words">
+            <p>As a child, my life revolved around moving from place to place, and it really felt like an adventure. I lived in Kenya, Israel, London, LA and New York, surrounded by fascinating cultures and people. Growing up that way gave me a deep curiosity about the world and made it easy to connect with those around me. It also made me want to understand how things work at a fundamental level, and how to use what people have in common to bridge their differences.</p>
+            <p>I have always been fascinated by technology, from the newest iPhones to desktop computers, and I spent much of my time learning about it. Curiosity has always been my engine. I believe the future is the present, so I was drawn to machine learning and the idea that a computer could learn, feel and even connect like a real person.</p>
+            <p>I would also like to shatter a stereotype. Yes, I love technology and computers, but I’m also a great fan of sports, both playing and following. My favorite sport is basketball, which has always been a passion of mine. I enjoy working out, traveling the world, hiking, cooking and music. I love languages and learning about other cultures: I’m fluent in English and Hebrew, and I’m learning Spanish. I hope to pursue a path that lets me keep seeing the world and its cultures, while making a positive impact wherever I am.</p>
+            <p>If you have questions or want to connect, please <a href="#connect">reach out</a>. I would love to hear from you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="band">
+      <div class="wrap">
+        <div class="head">
+          <h2>Resume</h2>
+        </div>
+
+        <dl class="facts">
+          <div><dt>School</dt><dd>University of Maryland, class of 2028. Computer science, 4.0 GPA, with minors in computational finance and general business.</dd></div>
+          <div><dt>Courses</dt><dd>Algorithms, machine learning, computer vision, data science, object-oriented programming, linear algebra, probability and statistics.</dd></div>
+          <div><dt>Languages, strongest first</dt><dd>Java, Python, C, SQL, Rust, OCaml, HTML, CSS, JavaScript.</dd></div>
+          <div><dt>Tools</dt><dd>FastAPI, LLMs, MCP, TensorFlow, Keras, scikit-learn, Pandas, NumPy, React, Pinecone, Git.</dd></div>
+        </dl>
+
+        <div class="links">
+          <a class="button blue" href="resume.pdf">View my resume</a>
+          <a class="button line" href="resume.pdf" download="Yaheli Azani Resume.pdf">Download it</a>
+        </div>
+
+        <!-- script.js opens this when someone clicks "View my resume" on a laptop -->
+        <div class="viewer" hidden>
+          <iframe src="resume.pdf#navpanes=0&amp;view=FitH" title="Yaheli Azani’s resume" loading="lazy"></iframe>
+          <p>Can’t see the PDF? <a href="resume.pdf" download="Yaheli Azani Resume.pdf">Download it here</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="connect" class="connect">
+    <div class="wrap">
+      <h2>Connect with me</h2>
+      <a href="tel:+19172262448">(917) 226-2448</a>
+      <a href="mailto:azaniyaheli@gmail.com">azaniyaheli@gmail.com</a>
+      <div class="icons">
+        <a class="icon" href="https://github.com/yaheli-azani" target="_blank" rel="noopener"><img src="images/github.svg" alt="GitHub" width="32" height="32"></a>
+        <a class="icon" href="https://www.linkedin.com/in/yaheli-azani/" target="_blank" rel="noopener"><img src="images/linkedin.svg" alt="LinkedIn" width="32" height="32"></a>
+      </div>
     </div>
-
-    <script>
-        const modals = document.querySelectorAll('.modal');
-        modals.forEach(modal => {
-            modal.addEventListener('hidden.bs.modal', () => {
-                const video = modal.querySelector('video');
-                if (video) {
-                    video.pause();
-                    video.currentTime = 0;
-                }
-            });
-        });
-    </script>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <p class="fine-print">© 2026 Yaheli Azani</p>
+  </footer>
 </body>
 </html>
